@@ -12,7 +12,7 @@
       "source": "./doola",
       "displayName": "doola",
       "description": "Form a US LLC or C-Corp in any of the 50 states or DC, end to end from a conversation: entity type and state, company name, industry, members or officers, ownership, and the state filing.",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "author": {
         "name": "doola",
         "url": "https://doola.com"
