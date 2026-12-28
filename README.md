@@ -1,5 +1,7 @@
 # doola plugins
 
+[![doola MCP connector](https://glama.ai/mcp/connectors/com.doola.mcp/doola/badges/score.svg)](https://glama.ai/mcp/connectors/com.doola.mcp/doola)
+
 The [doola](https://doola.com) plugin marketplace for **Claude Code**, **Grok Build**, and **Cursor**.
 
 This repo is a catalog containing a single plugin, `doola`, that connects your AI coding agent to
